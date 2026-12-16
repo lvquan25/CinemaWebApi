@@ -1,4 +1,3 @@
-FrontEnd : [https://github.com/lvquan25/movie-booking-frontend]
 Demo: [https://movie-booking-frontend-omega.vercel.app/]
 
 # 🎬 Cinema Ticket Booking System (CinemaWebApi)
